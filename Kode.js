@@ -742,6 +742,8 @@ function generateBankSoalAiDariJurnal(filter, authToken, authSid) { return CoreS
 function simpanBankSoalAiDraft(items, authToken, authSid) { return CoreSystem.simpanBankSoalAiDraft(items || [], authToken || '', _cbtSid_(authSid)); }
 function hapusBankSoal(id, authToken, authSid) { return CoreSystem.hapusBankSoal(id, authToken || '', _cbtSid_(authSid)); }
 function getBankSoalTemplate() { return CoreSystem.getBankSoalTemplate(_sid()); }
+function getPengaturanPinCbtAdmin() { return CoreSystem.getPengaturanPinCbtAdmin(_sid()); }
+function simpanPengaturanPinCbtAdmin(pin) { return CoreSystem.simpanPengaturanPinCbtAdmin(pin, _sid()); }
 function importBankSoalExcel(rows, nip, authToken, authSid, options) { return CoreSystem.importBankSoalExcel(rows, nip, authToken || '', _cbtSid_(authSid), options || {}); }
 function importBankSoalExcelAdmin(rows, nipTarget, options) { return CoreSystem.importBankSoalExcelAdmin(rows, nipTarget, options || {}, _sid()); }
 function getPengawasCbt(filter) { return CoreSystem.getPengawasCbt(filter || {}, _sid()); }
