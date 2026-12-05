@@ -699,7 +699,7 @@ function hapusTemplateDeskripsiMapel(id) { return CoreSystem.hapusTemplateDeskri
 function exportNilaiSemesterCSV(f) { return CoreSystem.exportNilaiSemesterCSV(f || {}, _sid()); }
 function exportNilaiSumatifExcel(f) { return CoreSystem.exportNilaiSumatifExcel(f || {}, _sid()); }
 function simpanJurnalMengajar(d) { return CoreSystem.simpanJurnalMengajar(d, _sid()); }
-function getRiwayatJurnalGuru(n) { return CoreSystem.getRiwayatJurnalGuru(n, _sid()); }
+function getRiwayatJurnalGuru(n, filter, authSid) { return CoreSystem.getRiwayatJurnalGuru(n, filter || {}, _cbtSid_(authSid)); }
 function getSiswaJurnalByKelas(k) { return CoreSystem.getSiswaJurnalByKelas(k, _sid()); }
 function getPilihanRekapKehadiranJurnalGuru(n) { return CoreSystem.getPilihanRekapKehadiranJurnalGuru(n, _sid()); }
 function getRekapKehadiranJurnalGuru(n, filter) { return CoreSystem.getRekapKehadiranJurnalGuru(n, filter || {}, _sid()); }
@@ -742,7 +742,7 @@ function generateBankSoalAiDariJurnal(filter, authToken, authSid) { return CoreS
 function simpanBankSoalAiDraft(items, authToken, authSid) { return CoreSystem.simpanBankSoalAiDraft(items || [], authToken || '', _cbtSid_(authSid)); }
 function hapusBankSoal(id, authToken, authSid) { return CoreSystem.hapusBankSoal(id, authToken || '', _cbtSid_(authSid)); }
 function getBankSoalTemplate() { return CoreSystem.getBankSoalTemplate(_sid()); }
-function importBankSoalExcel(rows, nip, authToken, authSid) { return CoreSystem.importBankSoalExcel(rows, nip, authToken || '', _cbtSid_(authSid)); }
+function importBankSoalExcel(rows, nip, authToken, authSid, options) { return CoreSystem.importBankSoalExcel(rows, nip, authToken || '', _cbtSid_(authSid), options || {}); }
 function importBankSoalExcelAdmin(rows, nipTarget, options) { return CoreSystem.importBankSoalExcelAdmin(rows, nipTarget, options || {}, _sid()); }
 function getPengawasCbt(filter) { return CoreSystem.getPengawasCbt(filter || {}, _sid()); }
 function simpanPengawasCbt(data) { return CoreSystem.simpanPengawasCbt(data, _sid()); }
