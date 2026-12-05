@@ -744,6 +744,8 @@ function hapusBankSoal(id, authToken, authSid) { return CoreSystem.hapusBankSoal
 function getBankSoalTemplate() { return CoreSystem.getBankSoalTemplate(_sid()); }
 function getPengaturanPinCbtAdmin() { return CoreSystem.getPengaturanPinCbtAdmin(_sid()); }
 function simpanPengaturanPinCbtAdmin(pin) { return CoreSystem.simpanPengaturanPinCbtAdmin(pin, _sid()); }
+function getPengaturanCbtAdmin() { return CoreSystem.getPengaturanCbtAdmin(_sid()); }
+function simpanPengaturanCbtAdmin(data) { return CoreSystem.simpanPengaturanCbtAdmin(data || {}, _sid()); }
 function importBankSoalExcel(rows, nip, authToken, authSid, options) { return CoreSystem.importBankSoalExcel(rows, nip, authToken || '', _cbtSid_(authSid), options || {}); }
 function importBankSoalExcelAdmin(rows, nipTarget, options) { return CoreSystem.importBankSoalExcelAdmin(rows, nipTarget, options || {}, _sid()); }
 function getPengawasCbt(filter) { return CoreSystem.getPengawasCbt(filter || {}, _sid()); }
@@ -755,7 +757,7 @@ function hapusUjian(id, authToken, authSid) { return CoreSystem.hapusUjian(id, a
 function getJadwalGuruCbt(nip, authToken, authSid) { return CoreSystem.getJadwalGuruCbt(nip, authToken || '', _cbtSid_(authSid)); }
 function getUjianSiswa(n, authToken, authSid) { return CoreSystem.getUjianSiswa(n, authToken || '', _cbtSid_(authSid)); }
 function getRiwayatUjianSiswa(nis, authToken, authSid) { return CoreSystem.getRiwayatUjianSiswa(nis, authToken || '', _cbtSid_(authSid)); }
-function mulaiUjianSiswa(nis, ujianId, token, preferredHasilId, authToken, authSid) { return CoreSystem.mulaiUjianSiswa(nis, ujianId, token, preferredHasilId || '', authToken || '', _cbtSid_(authSid)); }
+function mulaiUjianSiswa(nis, ujianId, token, preferredHasilId, authToken, authSid, clientMode) { return CoreSystem.mulaiUjianSiswa(nis, ujianId, token, preferredHasilId || '', authToken || '', _cbtSid_(authSid), clientMode || 'BROWSER'); }
 function submitUjianSiswa(nis, ujianId, jawaban, authToken, authSid) { return CoreSystem.submitUjianSiswa(nis, ujianId, jawaban, authToken || '', _cbtSid_(authSid)); }
 function getUjianPengawas(nip, authToken, authSid) { return CoreSystem.getUjianPengawas(nip, authToken || '', _cbtSid_(authSid)); }
 function getHasilUjianGuru(ujianId, authToken, authSid) { return CoreSystem.getHasilUjianGuru(ujianId, authToken || '', _cbtSid_(authSid)); }
@@ -785,7 +787,7 @@ function requestResumeApproval(nis, ujianId, authToken, authSid) { return CoreSy
 function approveResumeUjian(hasilId, approver, authToken, authSid) { return CoreSystem.approveResumeUjian(hasilId, approver, authToken || '', _cbtSid_(authSid)); }
 function resetPesertaUjianKeResume(hasilId, approver, authToken, authSid) { return CoreSystem.resetPesertaUjianKeResume(hasilId, approver, authToken || '', _cbtSid_(authSid)); }
 function cekPersetujuanResumeUjian(hasilId, authToken, authSid) { return CoreSystem.cekPersetujuanResumeUjian(hasilId, authToken || '', _cbtSid_(authSid)); }
-function lanjutkanResumeUjian(nis, hasilId, authToken, authSid) { return CoreSystem.lanjutkanResumeUjian(nis, hasilId, authToken || '', _cbtSid_(authSid)); }
+function lanjutkanResumeUjian(nis, hasilId, authToken, authSid, clientMode) { return CoreSystem.lanjutkanResumeUjian(nis, hasilId, authToken || '', _cbtSid_(authSid), clientMode || 'BROWSER'); }
 
 // I. TRIGGER (WAJIB ADA)
 function prosesAntrianAbsensi() { return CoreSystem.prosesAntrianAbsensi(_sid()); }
