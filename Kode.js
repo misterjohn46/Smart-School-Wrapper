@@ -614,6 +614,7 @@ function getJadwalMengajarGuru(n) { return CoreSystem.getJadwalMengajarGuru(n, _
 function getMappingKelasMapel(n) { return CoreSystem.getMappingKelasMapel(n, _sid()); }
 function getDataInputNilai(k, m, o) { return CoreSystem.getDataInputNilai(k, m, o || {}, _sid()); }
 function simpanNilaiSemester(d) { return CoreSystem.simpanNilaiSemester(d, _sid()); }
+function kirimHasilCbtKeNilai(d) { return CoreSystem.kirimHasilCbtKeNilai(d || {}, _sid()); }
 function kirimNilaiKeWaliKelas(d) { return CoreSystem.kirimNilaiKeWaliKelas(d, _sid()); }
 function batalKirimNilaiKeWaliKelas(d) { return CoreSystem.batalKirimNilaiKeWaliKelas(d || {}, _sid()); }
 function getPengaturanRdmSync() { return CoreSystem.getPengaturanRdmSync(_sid()); }
@@ -758,6 +759,7 @@ function getJadwalGuruCbt(nip, authToken, authSid) { return CoreSystem.getJadwal
 function getUjianSiswa(n, authToken, authSid) { return CoreSystem.getUjianSiswa(n, authToken || '', _cbtSid_(authSid)); }
 function getRiwayatUjianSiswa(nis, authToken, authSid) { return CoreSystem.getRiwayatUjianSiswa(nis, authToken || '', _cbtSid_(authSid)); }
 function mulaiUjianSiswa(nis, ujianId, token, preferredHasilId, authToken, authSid, clientMode) { return CoreSystem.mulaiUjianSiswa(nis, ujianId, token, preferredHasilId || '', authToken || '', _cbtSid_(authSid), clientMode || 'BROWSER'); }
+function simpanTandaTanganUjianSiswa(nis, hasilId, signatureDataUrl, authToken, authSid, clientMode) { return CoreSystem.simpanTandaTanganUjianSiswa(nis, hasilId, signatureDataUrl, authToken || '', _cbtSid_(authSid), clientMode || 'BROWSER'); }
 function submitUjianSiswa(nis, ujianId, jawaban, authToken, authSid) { return CoreSystem.submitUjianSiswa(nis, ujianId, jawaban, authToken || '', _cbtSid_(authSid)); }
 function getUjianPengawas(nip, authToken, authSid) { return CoreSystem.getUjianPengawas(nip, authToken || '', _cbtSid_(authSid)); }
 function getHasilUjianGuru(ujianId, authToken, authSid) { return CoreSystem.getHasilUjianGuru(ujianId, authToken || '', _cbtSid_(authSid)); }
