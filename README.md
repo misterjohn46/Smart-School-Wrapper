@@ -83,7 +83,7 @@ Gunakan halaman web updater. Tidak perlu buka Apps Script editor!
    > Cara dapat Script ID: buka Apps Script → **Project Settings** → scroll ke **IDs** → copy **Script ID**
 3. Klik **Connect Google Account** → login dengan akun Google yang punya akses ke Apps Script
 4. Klik **🚀 Push Kode.js**
-5. **Selesai!** Refresh editor Apps Script untuk melihat kode terbaru.
+5. **Wajib untuk Web App (`/exec`):** buka editor Apps Script → **Deploy → Manage deployments → Edit (ikon pensil) → Version: New version → Deploy** agar perubahan `Kode.js` aktif di URL Web App sekolah Anda.
 
 > **Keuntungan:** Tidak perlu copy-paste, tidak perlu buka editor. Cukup 3 klik.
 

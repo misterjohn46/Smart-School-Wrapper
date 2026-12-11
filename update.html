@@ -595,10 +595,11 @@
 
         const result = await pushResponse.json();
         log('green', `✅ Berhasil push ke Apps Script project!`);
+        log('dim', 'ℹ️  PENTING: Jika memakai Web App (/exec), buka Apps Script → Deploy → Manage deployments → Edit → Version: New version → Deploy.');
         setStepDone('step-push');
         setStepDone('step-done');
 
-        showStatus('success', `🎉 Sukses! Kode.js telah dipush ke project <strong>${scriptId}</strong>. Refresh editor Apps Script Anda untuk melihat perubahan.`);
+        showStatus('success', `🎉 Sukses! Kode.js telah dipush ke project <strong>${scriptId}</strong>.<br><small><b>Penting untuk Web App (/exec):</b> buka editor Apps Script → <b>Deploy → Manage deployments → Edit (ikon pensil) → Version: New version → Deploy</b> agar fitur baru aktif di URL /exec.</small>`);
         showToast('✅ Kode.js berhasil dipush!', 'success');
 
       } catch (err) {
