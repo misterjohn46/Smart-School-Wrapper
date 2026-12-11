@@ -609,6 +609,7 @@ function kirimPengumumanKelasWali(k, pesan, pengirim) { return CoreSystem.kirimP
 function ajukanIzinSiswa(f) { return CoreSystem.ajukanIzinSiswa(f, _sid()); }
 function ajukanIzinGuru(data) { return CoreSystem.ajukanIzinGuru(data, _sid()); }
 function getDataAkademikSiswa(n) { return CoreSystem.getDataAkademikSiswa(n, _sid()); }
+function getPenilaianHarianSiswa(nis, filter) { return CoreSystem.getPenilaianHarianSiswa(nis, filter || {}, _sid()); }
 function getJadwalGuruUntukIzin(nip, tanggalMulai, tanggalSelesai) { return CoreSystem.getJadwalGuruUntukIzin(nip, tanggalMulai, tanggalSelesai, _sid()); }
 function getJadwalMengajarGuru(n) { return CoreSystem.getJadwalMengajarGuru(n, _sid()); }
 function getMappingKelasMapel(n) { return CoreSystem.getMappingKelasMapel(n, _sid()); }
@@ -751,6 +752,8 @@ function importBankSoalExcel(rows, nip, authToken, authSid, options) { return Co
 function importBankSoalExcelAdmin(rows, nipTarget, options) { return CoreSystem.importBankSoalExcelAdmin(rows, nipTarget, options || {}, _sid()); }
 function getPengawasCbt(filter) { return CoreSystem.getPengawasCbt(filter || {}, _sid()); }
 function simpanPengawasCbt(data) { return CoreSystem.simpanPengawasCbt(data, _sid()); }
+function setStatusPengawasCbtAdmin(idOrRow, statusMengawas) { return CoreSystem.setStatusPengawasCbtAdmin(idOrRow, statusMengawas, _sid()); }
+function konfirmasiMengawasCbt(ujianId, catatan, authToken, authSid) { return CoreSystem.konfirmasiMengawasCbt(ujianId, catatan || '', authToken || '', _cbtSid_(authSid)); }
 function hapusPengawasCbt(idOrRow) { return CoreSystem.hapusPengawasCbt(idOrRow, _sid()); }
 function getUjianGuru(filter, authToken, authSid) { return CoreSystem.getUjianGuru(filter, authToken || '', _cbtSid_(authSid)); }
 function simpanUjian(data, authToken, authSid) { return CoreSystem.simpanUjian(data, authToken || '', _cbtSid_(authSid)); }
@@ -1267,6 +1270,8 @@ function getPengaturanAcaraGaji() { return CoreSystem.getPengaturanAcaraGaji(_si
 function simpanPengaturanAcaraGaji(form) { return CoreSystem.simpanPengaturanAcaraGaji(form, _sid()); }
 function getPengaturanDisiplinGaji() { return CoreSystem.getPengaturanDisiplinGaji(_sid()); }
 function simpanPengaturanDisiplinGaji(form) { return CoreSystem.simpanPengaturanDisiplinGaji(form, _sid()); }
+function getPengaturanPengawasGaji() { return CoreSystem.getPengaturanPengawasGaji(_sid()); }
+function simpanPengaturanPengawasGaji(form) { return CoreSystem.simpanPengaturanPengawasGaji(form, _sid()); }
 function getPengaturanDendaDhuha() { return CoreSystem.getPengaturanDendaDhuha(_sid()); }
 function simpanPengaturanDendaDhuha(form) { return CoreSystem.simpanPengaturanDendaDhuha(form, _sid()); }
 function getPengaturanAbsenDhuha() { return CoreSystem.getPengaturanAbsenDhuha(_sid()); }
